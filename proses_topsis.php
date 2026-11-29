@@ -140,6 +140,7 @@ function hitungTopsis($conn, $id_bobot = "BBT-01") {
         foreach ($kriteria as $k => $info) {
             $kol = $info['kolom'];
             $nilai = (float) $alternatif[$i][$kol];
+            //Normalisais matriks
             if ($pembagi[$k] == 0.0) {
                 $baris_r[$k] = 0.0;
             } else {
@@ -154,6 +155,7 @@ function hitungTopsis($conn, $id_bobot = "BBT-01") {
     for ($i = 0; $i < count($alternatif); $i++) {
         $baris_y = [];
         foreach ($kriteria as $k => $info) {
+            //normalisasi m atriks terbobot
             $baris_y[$k] = $w[$k] * $matriks_r[$i][$k];
         }
         $matriks_y[$i] = $baris_y;
@@ -169,6 +171,7 @@ function hitungTopsis($conn, $id_bobot = "BBT-01") {
             $kol_y[] = $matriks_y[$i][$k];
         }
 
+        //solusi ideal
         if ($info['tipe'] === 'benefit') {
             $ideal_pos[$k] = max($kol_y);
             $ideal_neg[$k] = min($kol_y);
@@ -185,6 +188,7 @@ function hitungTopsis($conn, $id_bobot = "BBT-01") {
         $sum_d_neg = 0.0;
 
         foreach ($kriteria as $k => $info) {
+            //jarak ideal
             $selisih_pos = $matriks_y[$i][$k] - $ideal_pos[$k];
             $selisih_neg = $matriks_y[$i][$k] - $ideal_neg[$k];
 
@@ -196,6 +200,7 @@ function hitungTopsis($conn, $id_bobot = "BBT-01") {
         $d_neg = sqrt($sum_d_neg);
         $penyebut = $d_pos + $d_neg;
 
+        //preferensi
         if ($penyebut == 0.0) {
             $preferensi = 0.0;
         } else {
