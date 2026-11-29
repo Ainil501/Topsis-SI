@@ -19,9 +19,9 @@ function pastikanBobotTersedia($conn, $id_bobot = "BBT-01") {
     }
 
     if ($id_bobot === "BBT-01") {
-        $b_pend = 5;
+        $b_pend = 4;
         $b_peng = 4;
-        $b_skil = 4;
+        $b_skil = 3;
         $b_usia = 3;
         $b_kara = 4;
 

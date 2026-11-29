@@ -3,7 +3,7 @@
     "id_pekerja": "P0001",
     "nama_pekerja": "Pelamar 0001",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 78,
     "usia": 26,
     "karakter": 91
@@ -148,7 +148,7 @@
     "nama_pekerja": "Pelamar 0017",
     "pendidikan": 1,
     "pengalaman": 7,
-    "skill": 0,
+    "skill": 1,
     "usia": 23,
     "karakter": 97
   },
@@ -202,7 +202,7 @@
     "nama_pekerja": "Pelamar 0023",
     "pendidikan": 2,
     "pengalaman": 7,
-    "skill": 0,
+    "skill": 1,
     "usia": 21,
     "karakter": 38
   },
@@ -246,7 +246,7 @@
     "id_pekerja": "P0028",
     "nama_pekerja": "Pelamar 0028",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 28,
     "usia": 21,
     "karakter": 87
@@ -363,7 +363,7 @@
     "id_pekerja": "P0041",
     "nama_pekerja": "Pelamar 0041",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 2,
     "usia": 50,
     "karakter": 50
@@ -381,7 +381,7 @@
     "id_pekerja": "P0043",
     "nama_pekerja": "Pelamar 0043",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 84,
     "usia": 47,
     "karakter": 5
@@ -636,7 +636,7 @@
     "pengalaman": 3,
     "skill": 96,
     "usia": 45,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0072",
@@ -786,7 +786,7 @@
     "id_pekerja": "P0088",
     "nama_pekerja": "Pelamar 0088",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 76,
     "usia": 27,
     "karakter": 13
@@ -894,10 +894,10 @@
     "id_pekerja": "P0100",
     "nama_pekerja": "Pelamar 0100",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 48,
     "usia": 45,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0101",
@@ -1083,7 +1083,7 @@
     "id_pekerja": "P0121",
     "nama_pekerja": "Pelamar 0121",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 17,
     "usia": 34,
     "karakter": 24
@@ -1092,7 +1092,7 @@
     "id_pekerja": "P0122",
     "nama_pekerja": "Pelamar 0122",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 95,
     "usia": 40,
     "karakter": 60
@@ -1128,7 +1128,7 @@
     "id_pekerja": "P0126",
     "nama_pekerja": "Pelamar 0126",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 96,
     "usia": 47,
     "karakter": 13
@@ -1164,7 +1164,7 @@
     "id_pekerja": "P0130",
     "nama_pekerja": "Pelamar 0130",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 78,
     "usia": 28,
     "karakter": 64
@@ -1255,7 +1255,7 @@
     "nama_pekerja": "Pelamar 0140",
     "pendidikan": 2,
     "pengalaman": 15,
-    "skill": 0,
+    "skill": 1,
     "usia": 31,
     "karakter": 55
   },
@@ -1272,7 +1272,7 @@
     "id_pekerja": "P0142",
     "nama_pekerja": "Pelamar 0142",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 38,
     "usia": 43,
     "karakter": 14
@@ -1488,7 +1488,7 @@
     "id_pekerja": "P0166",
     "nama_pekerja": "Pelamar 0166",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 87,
     "usia": 42,
     "karakter": 43
@@ -1578,7 +1578,7 @@
     "id_pekerja": "P0176",
     "nama_pekerja": "Pelamar 0176",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 20,
     "usia": 20,
     "karakter": 89
@@ -1659,7 +1659,7 @@
     "id_pekerja": "P0185",
     "nama_pekerja": "Pelamar 0185",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 84,
     "usia": 42,
     "karakter": 23
@@ -1785,7 +1785,7 @@
     "id_pekerja": "P0199",
     "nama_pekerja": "Pelamar 0199",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 69,
     "usia": 26,
     "karakter": 80
@@ -1824,7 +1824,7 @@
     "pengalaman": 13,
     "skill": 93,
     "usia": 23,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0204",
@@ -1974,7 +1974,7 @@
     "id_pekerja": "P0220",
     "nama_pekerja": "Pelamar 0220",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 3,
     "usia": 29,
     "karakter": 5
@@ -2055,7 +2055,7 @@
     "id_pekerja": "P0229",
     "nama_pekerja": "Pelamar 0229",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 32,
     "usia": 31,
     "karakter": 49
@@ -2118,7 +2118,7 @@
     "id_pekerja": "P0236",
     "nama_pekerja": "Pelamar 0236",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 31,
     "usia": 47,
     "karakter": 47
@@ -2145,7 +2145,7 @@
     "id_pekerja": "P0239",
     "nama_pekerja": "Pelamar 0239",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 59,
     "usia": 49,
     "karakter": 81
@@ -2461,7 +2461,7 @@
     "nama_pekerja": "Pelamar 0274",
     "pendidikan": 1,
     "pengalaman": 15,
-    "skill": 0,
+    "skill": 1,
     "usia": 49,
     "karakter": 52
   },
@@ -2541,7 +2541,7 @@
     "id_pekerja": "P0283",
     "nama_pekerja": "Pelamar 0283",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 48,
     "usia": 46,
     "karakter": 87
@@ -2604,7 +2604,7 @@
     "id_pekerja": "P0290",
     "nama_pekerja": "Pelamar 0290",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 2,
     "usia": 24,
     "karakter": 45
@@ -2667,7 +2667,7 @@
     "id_pekerja": "P0297",
     "nama_pekerja": "Pelamar 0297",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 49,
     "usia": 31,
     "karakter": 48
@@ -2793,7 +2793,7 @@
     "id_pekerja": "P0311",
     "nama_pekerja": "Pelamar 0311",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 31,
     "usia": 39,
     "karakter": 62
@@ -3027,7 +3027,7 @@
     "id_pekerja": "P0337",
     "nama_pekerja": "Pelamar 0337",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 81,
     "usia": 26,
     "karakter": 27
@@ -3072,7 +3072,7 @@
     "id_pekerja": "P0342",
     "nama_pekerja": "Pelamar 0342",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 99,
     "usia": 26,
     "karakter": 72
@@ -3081,7 +3081,7 @@
     "id_pekerja": "P0343",
     "nama_pekerja": "Pelamar 0343",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 44,
     "usia": 37,
     "karakter": 99
@@ -3216,7 +3216,7 @@
     "id_pekerja": "P0358",
     "nama_pekerja": "Pelamar 0358",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 9,
     "usia": 35,
     "karakter": 3
@@ -3414,7 +3414,7 @@
     "id_pekerja": "P0380",
     "nama_pekerja": "Pelamar 0380",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 7,
     "usia": 22,
     "karakter": 63
@@ -3507,7 +3507,7 @@
     "pengalaman": 5,
     "skill": 86,
     "usia": 27,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0391",
@@ -3522,7 +3522,7 @@
     "id_pekerja": "P0392",
     "nama_pekerja": "Pelamar 0392",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 68,
     "usia": 25,
     "karakter": 57
@@ -3540,7 +3540,7 @@
     "id_pekerja": "P0394",
     "nama_pekerja": "Pelamar 0394",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 80,
     "usia": 39,
     "karakter": 61
@@ -3624,7 +3624,7 @@
     "pengalaman": 14,
     "skill": 9,
     "usia": 37,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0404",
@@ -3793,7 +3793,7 @@
     "nama_pekerja": "Pelamar 0422",
     "pendidikan": 1,
     "pengalaman": 11,
-    "skill": 0,
+    "skill": 1,
     "usia": 26,
     "karakter": 37
   },
@@ -3855,7 +3855,7 @@
     "id_pekerja": "P0429",
     "nama_pekerja": "Pelamar 0429",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 14,
     "usia": 38,
     "karakter": 10
@@ -3873,7 +3873,7 @@
     "id_pekerja": "P0431",
     "nama_pekerja": "Pelamar 0431",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 92,
     "usia": 42,
     "karakter": 23
@@ -3936,7 +3936,7 @@
     "id_pekerja": "P0438",
     "nama_pekerja": "Pelamar 0438",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 64,
     "usia": 38,
     "karakter": 56
@@ -3984,7 +3984,7 @@
     "pengalaman": 12,
     "skill": 18,
     "usia": 21,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0444",
@@ -3999,7 +3999,7 @@
     "id_pekerja": "P0445",
     "nama_pekerja": "Pelamar 0445",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 35,
     "usia": 49,
     "karakter": 11
@@ -4062,7 +4062,7 @@
     "id_pekerja": "P0452",
     "nama_pekerja": "Pelamar 0452",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 35,
     "usia": 48,
     "karakter": 97
@@ -4143,7 +4143,7 @@
     "id_pekerja": "P0461",
     "nama_pekerja": "Pelamar 0461",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 86,
     "usia": 49,
     "karakter": 34
@@ -4188,7 +4188,7 @@
     "id_pekerja": "P0466",
     "nama_pekerja": "Pelamar 0466",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 53,
     "usia": 22,
     "karakter": 52
@@ -4224,7 +4224,7 @@
     "id_pekerja": "P0470",
     "nama_pekerja": "Pelamar 0470",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 94,
     "usia": 43,
     "karakter": 66
@@ -4251,7 +4251,7 @@
     "id_pekerja": "P0473",
     "nama_pekerja": "Pelamar 0473",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 52,
     "usia": 33,
     "karakter": 14
@@ -4260,7 +4260,7 @@
     "id_pekerja": "P0474",
     "nama_pekerja": "Pelamar 0474",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 76,
     "usia": 40,
     "karakter": 86
@@ -4278,7 +4278,7 @@
     "id_pekerja": "P0476",
     "nama_pekerja": "Pelamar 0476",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 59,
     "usia": 22,
     "karakter": 81
@@ -4423,7 +4423,7 @@
     "nama_pekerja": "Pelamar 0492",
     "pendidikan": 2,
     "pengalaman": 11,
-    "skill": 0,
+    "skill": 1,
     "usia": 22,
     "karakter": 18
   },
@@ -4458,7 +4458,7 @@
     "id_pekerja": "P0496",
     "nama_pekerja": "Pelamar 0496",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 92,
     "usia": 37,
     "karakter": 18
@@ -4863,7 +4863,7 @@
     "id_pekerja": "P0541",
     "nama_pekerja": "Pelamar 0541",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 35,
     "usia": 21,
     "karakter": 85
@@ -5214,7 +5214,7 @@
     "id_pekerja": "P0580",
     "nama_pekerja": "Pelamar 0580",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 28,
     "usia": 27,
     "karakter": 12
@@ -5430,7 +5430,7 @@
     "id_pekerja": "P0604",
     "nama_pekerja": "Pelamar 0604",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 22,
     "usia": 31,
     "karakter": 75
@@ -5485,7 +5485,7 @@
     "nama_pekerja": "Pelamar 0610",
     "pendidikan": 2,
     "pengalaman": 12,
-    "skill": 0,
+    "skill": 1,
     "usia": 34,
     "karakter": 66
   },
@@ -5574,7 +5574,7 @@
     "id_pekerja": "P0620",
     "nama_pekerja": "Pelamar 0620",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 69,
     "usia": 35,
     "karakter": 90
@@ -5748,7 +5748,7 @@
     "pengalaman": 10,
     "skill": 17,
     "usia": 24,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0640",
@@ -5916,7 +5916,7 @@
     "id_pekerja": "P0658",
     "nama_pekerja": "Pelamar 0658",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 17,
     "usia": 24,
     "karakter": 4
@@ -6015,7 +6015,7 @@
     "id_pekerja": "P0669",
     "nama_pekerja": "Pelamar 0669",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 60,
     "usia": 45,
     "karakter": 18
@@ -6114,7 +6114,7 @@
     "id_pekerja": "P0680",
     "nama_pekerja": "Pelamar 0680",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 46,
     "usia": 42,
     "karakter": 15
@@ -6124,7 +6124,7 @@
     "nama_pekerja": "Pelamar 0681",
     "pendidikan": 1,
     "pengalaman": 13,
-    "skill": 0,
+    "skill": 1,
     "usia": 21,
     "karakter": 16
   },
@@ -6198,7 +6198,7 @@
     "pengalaman": 10,
     "skill": 61,
     "usia": 22,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0690",
@@ -6375,7 +6375,7 @@
     "id_pekerja": "P0709",
     "nama_pekerja": "Pelamar 0709",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 59,
     "usia": 33,
     "karakter": 70
@@ -6402,7 +6402,7 @@
     "id_pekerja": "P0712",
     "nama_pekerja": "Pelamar 0712",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 36,
     "usia": 38,
     "karakter": 77
@@ -6699,7 +6699,7 @@
     "id_pekerja": "P0745",
     "nama_pekerja": "Pelamar 0745",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 10,
     "usia": 43,
     "karakter": 37
@@ -6924,7 +6924,7 @@
     "id_pekerja": "P0770",
     "nama_pekerja": "Pelamar 0770",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 96,
     "usia": 39,
     "karakter": 85
@@ -7113,8 +7113,8 @@
     "id_pekerja": "P0791",
     "nama_pekerja": "Pelamar 0791",
     "pendidikan": 1,
-    "pengalaman": 0,
-    "skill": 0,
+    "pengalaman": 1,
+    "skill": 1,
     "usia": 45,
     "karakter": 13
   },
@@ -7132,7 +7132,7 @@
     "nama_pekerja": "Pelamar 0793",
     "pendidikan": 3,
     "pengalaman": 3,
-    "skill": 0,
+    "skill": 1,
     "usia": 35,
     "karakter": 62
   },
@@ -7303,7 +7303,7 @@
     "nama_pekerja": "Pelamar 0812",
     "pendidikan": 1,
     "pengalaman": 14,
-    "skill": 0,
+    "skill": 1,
     "usia": 26,
     "karakter": 12
   },
@@ -7554,7 +7554,7 @@
     "id_pekerja": "P0840",
     "nama_pekerja": "Pelamar 0840",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 44,
     "usia": 45,
     "karakter": 86
@@ -7833,7 +7833,7 @@
     "id_pekerja": "P0871",
     "nama_pekerja": "Pelamar 0871",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 4,
     "usia": 38,
     "karakter": 18
@@ -7869,7 +7869,7 @@
     "id_pekerja": "P0875",
     "nama_pekerja": "Pelamar 0875",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 28,
     "usia": 32,
     "karakter": 58
@@ -7941,7 +7941,7 @@
     "id_pekerja": "P0883",
     "nama_pekerja": "Pelamar 0883",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 29,
     "usia": 27,
     "karakter": 5
@@ -8013,7 +8013,7 @@
     "id_pekerja": "P0891",
     "nama_pekerja": "Pelamar 0891",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 78,
     "usia": 47,
     "karakter": 5
@@ -8193,7 +8193,7 @@
     "id_pekerja": "P0911",
     "nama_pekerja": "Pelamar 0911",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 94,
     "usia": 41,
     "karakter": 44
@@ -8355,7 +8355,7 @@
     "id_pekerja": "P0929",
     "nama_pekerja": "Pelamar 0929",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 24,
     "usia": 40,
     "karakter": 36
@@ -8607,7 +8607,7 @@
     "id_pekerja": "P0957",
     "nama_pekerja": "Pelamar 0957",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 73,
     "usia": 24,
     "karakter": 19
@@ -8760,7 +8760,7 @@
     "id_pekerja": "P0974",
     "nama_pekerja": "Pelamar 0974",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 81,
     "usia": 22,
     "karakter": 77
@@ -8769,7 +8769,7 @@
     "id_pekerja": "P0975",
     "nama_pekerja": "Pelamar 0975",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 92,
     "usia": 48,
     "karakter": 50
@@ -8826,7 +8826,7 @@
     "pengalaman": 13,
     "skill": 87,
     "usia": 44,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P0982",
@@ -9076,7 +9076,7 @@
     "nama_pekerja": "Pelamar 1009",
     "pendidikan": 2,
     "pengalaman": 6,
-    "skill": 0,
+    "skill": 1,
     "usia": 21,
     "karakter": 58
   },
@@ -9159,7 +9159,7 @@
     "pengalaman": 11,
     "skill": 38,
     "usia": 47,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P1019",
@@ -9192,7 +9192,7 @@
     "id_pekerja": "P1022",
     "nama_pekerja": "Pelamar 1022",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 3,
     "usia": 24,
     "karakter": 58
@@ -9570,7 +9570,7 @@
     "id_pekerja": "P1064",
     "nama_pekerja": "Pelamar 1064",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 94,
     "usia": 24,
     "karakter": 7
@@ -9579,7 +9579,7 @@
     "id_pekerja": "P1065",
     "nama_pekerja": "Pelamar 1065",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 69,
     "usia": 49,
     "karakter": 20
@@ -9759,7 +9759,7 @@
     "id_pekerja": "P1085",
     "nama_pekerja": "Pelamar 1085",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 89,
     "usia": 25,
     "karakter": 53
@@ -9840,7 +9840,7 @@
     "id_pekerja": "P1094",
     "nama_pekerja": "Pelamar 1094",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 56,
     "usia": 21,
     "karakter": 45
@@ -10146,7 +10146,7 @@
     "id_pekerja": "P1128",
     "nama_pekerja": "Pelamar 1128",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 99,
     "usia": 30,
     "karakter": 12
@@ -10155,7 +10155,7 @@
     "id_pekerja": "P1129",
     "nama_pekerja": "Pelamar 1129",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 50,
     "usia": 38,
     "karakter": 86
@@ -10614,7 +10614,7 @@
     "id_pekerja": "P1180",
     "nama_pekerja": "Pelamar 1180",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 94,
     "usia": 41,
     "karakter": 87
@@ -10813,7 +10813,7 @@
     "nama_pekerja": "Pelamar 1202",
     "pendidikan": 4,
     "pengalaman": 14,
-    "skill": 0,
+    "skill": 1,
     "usia": 33,
     "karakter": 19
   },
@@ -10839,7 +10839,7 @@
     "id_pekerja": "P1205",
     "nama_pekerja": "Pelamar 1205",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 50,
     "usia": 42,
     "karakter": 67
@@ -10875,7 +10875,7 @@
     "id_pekerja": "P1209",
     "nama_pekerja": "Pelamar 1209",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 46,
     "usia": 32,
     "karakter": 45
@@ -10902,7 +10902,7 @@
     "id_pekerja": "P1212",
     "nama_pekerja": "Pelamar 1212",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 82,
     "usia": 46,
     "karakter": 45
@@ -10911,7 +10911,7 @@
     "id_pekerja": "P1213",
     "nama_pekerja": "Pelamar 1213",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 92,
     "usia": 43,
     "karakter": 27
@@ -10938,7 +10938,7 @@
     "id_pekerja": "P1216",
     "nama_pekerja": "Pelamar 1216",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 11,
     "usia": 22,
     "karakter": 25
@@ -11100,7 +11100,7 @@
     "id_pekerja": "P1234",
     "nama_pekerja": "Pelamar 1234",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 76,
     "usia": 29,
     "karakter": 41
@@ -11190,7 +11190,7 @@
     "id_pekerja": "P1244",
     "nama_pekerja": "Pelamar 1244",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 17,
     "usia": 36,
     "karakter": 4
@@ -11263,7 +11263,7 @@
     "nama_pekerja": "Pelamar 1252",
     "pendidikan": 3,
     "pengalaman": 13,
-    "skill": 0,
+    "skill": 1,
     "usia": 32,
     "karakter": 77
   },
@@ -11343,7 +11343,7 @@
     "id_pekerja": "P1261",
     "nama_pekerja": "Pelamar 1261",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 36,
     "usia": 27,
     "karakter": 80
@@ -11478,7 +11478,7 @@
     "id_pekerja": "P1276",
     "nama_pekerja": "Pelamar 1276",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 6,
     "usia": 25,
     "karakter": 89
@@ -11532,7 +11532,7 @@
     "id_pekerja": "P1282",
     "nama_pekerja": "Pelamar 1282",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 24,
     "usia": 40,
     "karakter": 47
@@ -11622,7 +11622,7 @@
     "id_pekerja": "P1292",
     "nama_pekerja": "Pelamar 1292",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 92,
     "usia": 49,
     "karakter": 61
@@ -11670,7 +11670,7 @@
     "pengalaman": 7,
     "skill": 68,
     "usia": 42,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P1298",
@@ -11712,7 +11712,7 @@
     "id_pekerja": "P1302",
     "nama_pekerja": "Pelamar 1302",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 98,
     "usia": 24,
     "karakter": 62
@@ -11802,7 +11802,7 @@
     "id_pekerja": "P1312",
     "nama_pekerja": "Pelamar 1312",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 2,
     "usia": 34,
     "karakter": 66
@@ -11811,7 +11811,7 @@
     "id_pekerja": "P1313",
     "nama_pekerja": "Pelamar 1313",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 36,
     "usia": 25,
     "karakter": 45
@@ -11991,7 +11991,7 @@
     "id_pekerja": "P1333",
     "nama_pekerja": "Pelamar 1333",
     "pendidikan": 4,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 56,
     "usia": 41,
     "karakter": 98
@@ -12036,7 +12036,7 @@
     "id_pekerja": "P1338",
     "nama_pekerja": "Pelamar 1338",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 57,
     "usia": 39,
     "karakter": 34
@@ -12126,7 +12126,7 @@
     "id_pekerja": "P1348",
     "nama_pekerja": "Pelamar 1348",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 100,
     "usia": 30,
     "karakter": 76
@@ -12261,7 +12261,7 @@
     "id_pekerja": "P1363",
     "nama_pekerja": "Pelamar 1363",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 55,
     "usia": 21,
     "karakter": 83
@@ -12333,7 +12333,7 @@
     "id_pekerja": "P1371",
     "nama_pekerja": "Pelamar 1371",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 8,
     "usia": 28,
     "karakter": 5
@@ -12468,7 +12468,7 @@
     "id_pekerja": "P1386",
     "nama_pekerja": "Pelamar 1386",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 35,
     "usia": 31,
     "karakter": 59
@@ -12513,7 +12513,7 @@
     "id_pekerja": "P1391",
     "nama_pekerja": "Pelamar 1391",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 11,
     "usia": 30,
     "karakter": 90
@@ -12640,7 +12640,7 @@
     "nama_pekerja": "Pelamar 1405",
     "pendidikan": 1,
     "pengalaman": 7,
-    "skill": 0,
+    "skill": 1,
     "usia": 24,
     "karakter": 92
   },
@@ -12909,7 +12909,7 @@
     "id_pekerja": "P1435",
     "nama_pekerja": "Pelamar 1435",
     "pendidikan": 1,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 93,
     "usia": 34,
     "karakter": 69
@@ -13098,7 +13098,7 @@
     "id_pekerja": "P1456",
     "nama_pekerja": "Pelamar 1456",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 56,
     "usia": 29,
     "karakter": 20
@@ -13188,7 +13188,7 @@
     "id_pekerja": "P1466",
     "nama_pekerja": "Pelamar 1466",
     "pendidikan": 3,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 46,
     "usia": 23,
     "karakter": 32
@@ -13242,7 +13242,7 @@
     "id_pekerja": "P1472",
     "nama_pekerja": "Pelamar 1472",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 13,
     "usia": 24,
     "karakter": 90
@@ -13389,7 +13389,7 @@
     "pengalaman": 4,
     "skill": 23,
     "usia": 50,
-    "karakter": 0
+    "karakter": 1
   },
   {
     "id_pekerja": "P1489",
@@ -13404,7 +13404,7 @@
     "id_pekerja": "P1490",
     "nama_pekerja": "Pelamar 1490",
     "pendidikan": 2,
-    "pengalaman": 0,
+    "pengalaman": 1,
     "skill": 15,
     "usia": 23,
     "karakter": 41
