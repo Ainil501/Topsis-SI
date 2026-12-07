@@ -1,6 +1,5 @@
 <?php
 require_once 'koneksi.php';
-mysqli_set_charset($conn, 'utf8mb4');
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
@@ -283,7 +282,12 @@ function hitungTopsis($conn)
     }
 
     usort($perhitungan, function ($a, $b) {
-        return $b['preferensi'] <=> $a['preferensi'];
+        $urutanPreferensi = $b['preferensi'] <=> $a['preferensi'];
+        if ($urutanPreferensi !== 0) {
+            return $urutanPreferensi;
+        }
+
+        return strcmp((string) $a['id_pekerja'], (string) $b['id_pekerja']);
     });
     foreach ($perhitungan as $i => &$item) {
         $item['ranking'] = $i + 1;

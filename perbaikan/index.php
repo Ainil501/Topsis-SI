@@ -133,6 +133,50 @@ if (isset($_POST['import'])) {
         exit;
     }
     $data = json_decode(file_get_contents($file), true);
+    if (!is_array($data) || json_last_error() !== JSON_ERROR_NONE) {
+        header('Location: index.php?msg=' . urlencode('Format data_pekerja.json tidak valid.'));
+        exit;
+    }
+
+    $dataImport = [];
+    $urutanKolomJson = null;
+    $nomorBaris = 0;
+    foreach ($data as $d) {
+        $nomorBaris++;
+        if (!is_array($d) || !isset($d['id_pekerja'], $d['nama_pekerja'])) {
+            header('Location: index.php?msg=' . urlencode('Data pekerja pada urutan ' . $nomorBaris . ' tidak memiliki ID atau nama.'));
+            exit;
+        }
+
+        $kolomJson = [];
+        $nilai = [];
+        foreach ($d as $kolom => $nilaiKolom) {
+            if ($kolom === 'id_pekerja' || $kolom === 'nama_pekerja') {
+                continue;
+            }
+            $kolomJson[] = $kolom;
+            if ($nilaiKolom !== null && filter_var($nilaiKolom, FILTER_VALIDATE_INT) === false) {
+                header('Location: index.php?msg=' . urlencode('Nilai kriteria pada urutan ' . $nomorBaris . ' harus berupa bilangan bulat.'));
+                exit;
+            }
+            $nilai[] = $nilaiKolom === null ? null : (int) $nilaiKolom;
+        }
+
+        if (count($nilai) !== count($kriteria)) {
+            header('Location: index.php?msg=' . urlencode('Jumlah nilai pada data_pekerja.json harus sama dengan jumlah kriteria aktif.'));
+            exit;
+        }
+        if ($urutanKolomJson !== null && $kolomJson !== $urutanKolomJson) {
+            header('Location: index.php?msg=' . urlencode('Urutan kolom nilai harus sama pada setiap data pekerja di JSON.'));
+            exit;
+        }
+        $urutanKolomJson = $kolomJson;
+        $dataImport[] = [
+            'id_pekerja' => $d['id_pekerja'],
+            'nama_pekerja' => $d['nama_pekerja'],
+            'nilai' => $nilai,
+        ];
+    }
 
     // Ambil semua ID yang sudah ada (1 query, lebih cepat daripada cek satu-satu)
     $ada = [];
@@ -149,27 +193,38 @@ if (isset($_POST['import'])) {
         die('Gagal menyiapkan import pekerja: ' . mysqli_error($conn));
     }
 
+    $setKriteria = array_map(function ($kolom) {
+        return $kolom . ' = COALESCE(' . $kolom . ', ?)';
+    }, kolomNilaiKriteriaSql($kriteria));
+    $sqlUpdate = 'UPDATE tabel_pekerja SET ' . implode(', ', $setKriteria) . ' WHERE id_pekerja = ?';
+    $stmtUpdate = mysqli_prepare($conn, $sqlUpdate);
+    if (!$stmtUpdate) {
+        die('Gagal menyiapkan pembaruan data impor: ' . mysqli_error($conn));
+    }
+
     $masuk = 0;
+    $diperbarui = 0;
     $skip = 0;
-    $kolomJson = [
-        'pendidikan' => 'pendidikan',
-        'pengalaman kerja' => 'pengalaman',
-        'skill' => 'skill',
-        'usia' => 'usia',
-        'karakter' => 'karakter',
-    ];
     mysqli_begin_transaction($conn);
-    foreach ($data as $d) {
+    foreach ($dataImport as $d) {
+        $params = [$d['id_pekerja'], $d['nama_pekerja']];
+        $nilai = $d['nilai'];
+
         if (isset($ada[$d['id_pekerja']])) {
-            $skip++;
+            $berhasil = mysqli_stmt_execute($stmtUpdate, array_merge($nilai, [$d['id_pekerja']]));
+            if (!$berhasil) {
+                mysqli_rollback($conn);
+                die('Gagal memperbarui pekerja yang sudah ada: ' . mysqli_stmt_error($stmtUpdate));
+            }
+            if (mysqli_stmt_affected_rows($stmtUpdate) > 0) {
+                $diperbarui++;
+            } else {
+                $skip++;
+            }
             continue;
         }
-        $params = [$d['id_pekerja'], $d['nama_pekerja']];
-        foreach ($kriteria as $info) {
-            $namaKriteria = strtolower(trim($info['nama_kriteria']));
-            $field = $kolomJson[$namaKriteria] ?? null;
-            $params[] = $field !== null && isset($d[$field]) ? (int) $d[$field] : null;
-        }
+
+        $params = array_merge($params, $nilai);
         if (!mysqli_stmt_execute($stmt, $params)) {
             mysqli_rollback($conn);
             die('Gagal mengimpor pekerja: ' . mysqli_stmt_error($stmt));
@@ -178,11 +233,12 @@ if (isset($_POST['import'])) {
     }
     mysqli_commit($conn);
     mysqli_stmt_close($stmt);
+    mysqli_stmt_close($stmtUpdate);
     if (!mysqli_query($conn, 'DELETE FROM tabel_nilai')) {
         die('Gagal menghapus hasil TOPSIS lama: ' . mysqli_error($conn));
     }
 
-    header('Location: index.php?msg=' . urlencode("Import selesai: $masuk ditambahkan, $skip dilewati (sudah ada)"));
+    header('Location: index.php?msg=' . urlencode("Import selesai: $masuk ditambahkan, $diperbarui diperbarui, $skip dilewati (data sudah terisi)"));
     exit;
 }
 

@@ -1,6 +1,6 @@
 <?php
-require_once 'proses_topsis.php';
 require_once 'koneksi.php';
+require_once 'proses_topsis.php';
 
 /* ================= CREATE ================= */
 if (isset($_POST['tambah'])) {
@@ -88,20 +88,61 @@ if (isset($_POST['edit'])) {
 
 /* ================= DELETE ================= */
 if (isset($_POST['hapus'])) {
-    mysqli_begin_transaction($conn);
-    try {
-        if (!mysqli_query($conn, 'DELETE FROM tabel_nilai')) {
-            throw new mysqli_sql_exception(mysqli_error($conn));
-        }
-
-        $stmt = mysqli_prepare($conn, 'DELETE FROM tabel_kriteria WHERE id_kriteria=?');
-        mysqli_stmt_bind_param($stmt, 'i', $_POST['hapus']);
-        mysqli_stmt_execute($stmt);
-        mysqli_commit($conn);
-    } catch (mysqli_sql_exception $e) {
-        mysqli_rollback($conn);
-        throw $e;
+    $id = filter_var($_POST['hapus'], FILTER_VALIDATE_INT);
+    if ($id === false || $id <= 0) {
+        header('Location: kriteria.php?msg=' . urlencode('Kriteria tidak valid.'));
+        exit;
     }
+
+    $stmt = mysqli_prepare($conn, 'SELECT kode FROM tabel_kriteria WHERE id_kriteria=?');
+    if (!$stmt) {
+        die('Gagal mencari kriteria: ' . htmlspecialchars(mysqli_error($conn)));
+    }
+    mysqli_stmt_bind_param($stmt, 'i', $id);
+    if (!mysqli_stmt_execute($stmt)) {
+        die('Gagal mencari kriteria: ' . htmlspecialchars(mysqli_stmt_error($stmt)));
+    }
+    $kriteria = mysqli_fetch_assoc(mysqli_stmt_get_result($stmt));
+    mysqli_stmt_close($stmt);
+    if (!$kriteria) {
+        header('Location: kriteria.php?msg=' . urlencode('Kriteria tidak ditemukan.'));
+        exit;
+    }
+
+    $kode = strtoupper(trim($kriteria['kode']));
+    if (!preg_match('/^C[0-9]{1,4}$/', $kode)) {
+        die('Kode kriteria pada database tidak valid.');
+    }
+    if (!mysqli_query($conn, 'DELETE FROM tabel_nilai')) {
+        die('Gagal menghapus hasil TOPSIS lama: ' . htmlspecialchars(mysqli_error($conn)));
+    }
+
+    foreach ([
+        ['tabel_pekerja', $kode],
+        ['tabel_nilai', 'r_' . $kode],
+        ['tabel_nilai', 'y_' . $kode],
+    ] as $kolom) {
+        list($tabel, $namaKolom) = $kolom;
+        $cekKolom = kolomDatabaseAda($conn, $tabel, $namaKolom);
+        if (!$cekKolom['ok']) {
+            die('Gagal memeriksa kolom kriteria: ' . htmlspecialchars($cekKolom['pesan']));
+        }
+        if ($cekKolom['ada'] && !mysqli_query($conn, 'ALTER TABLE `' . $tabel . '` DROP COLUMN `' . $namaKolom . '`')) {
+            die('Gagal menghapus kolom ' . htmlspecialchars($namaKolom) . ': ' . htmlspecialchars(mysqli_error($conn)));
+        }
+    }
+
+    $stmt = mysqli_prepare($conn, 'DELETE FROM tabel_kriteria WHERE id_kriteria=?');
+    if (!$stmt) {
+        die('Gagal menyiapkan penghapusan kriteria: ' . htmlspecialchars(mysqli_error($conn)));
+    }
+    mysqli_stmt_bind_param($stmt, 'i', $id);
+    if (!mysqli_stmt_execute($stmt)) {
+        $pesan = mysqli_stmt_error($stmt);
+        mysqli_stmt_close($stmt);
+        die('Gagal menghapus kriteria: ' . htmlspecialchars($pesan));
+    }
+    mysqli_stmt_close($stmt);
     header('Location: kriteria.php?msg=' . urlencode('Data berhasil dihapus'));
     exit;
 }
@@ -160,7 +201,7 @@ if (isset($_GET['edit'])) {
         <form method="post">
             <?php if ($edit): ?>
                 <input type="hidden" name="id_kriteria" value="<?= htmlspecialchars($edit['id_kriteria']) ?>">
-                <input type="text" name="kode" value="<?= htmlspecialchars($edit['kode']) ?>" readonly>
+                <input type="text" name="kode" value="<?= htmlspecialchars($edit['kode']) ?>" <?php if ($edit): ?>disabled<?php endif; ?>>
             <?php else: ?>
                 <input type="text" name="kode" placeholder="Kode (contoh: C6)" pattern="C[0-9]{1,4}" required>
             <?php endif; ?>

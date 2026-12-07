@@ -35,17 +35,17 @@ body {
 
 <div class="topnav">
     <a href="index.php"
-       class="<?= $halaman_sekarang == 'index.php?kuota=' ? 'active' : '' ?>">
+       class="<?= $halaman_sekarang == 'index.php' ? 'active' : '' ?>">
        Home
     </a>
 
     <a href="topsis.php"
-       class="<?= $halaman_sekarang == 'topsis.php?kuota=' ? 'active' : '' ?>">
+       class="<?= $halaman_sekarang == 'topsis.php' ? 'active' : '' ?>">
        Topsis
     </a>
 
     <a href="detail.php"
-       class="<?= $halaman_sekarang == 'detail.php?kuota=' ? 'active' : '' ?>">
+       class="<?= $halaman_sekarang == 'detail.php' ? 'active' : '' ?>">
        Detail
     </a>
 
